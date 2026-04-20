@@ -1,0 +1,30 @@
+{
+  "block_id": "trial-001",
+  "tier": "observed_human",
+  "endpoint": "overall_survival",
+  "claim": "Phase 3 randomized controlled trial meets pre-specified OS endpoint.",
+  "effect_direction": "positive",
+  "dose_range": [20.0, 40.0],
+  "safety_signal": true,
+  "payload": {
+    "endpoint_definition": "time from randomization to death from any cause",
+    "protocol_registered": true,
+    "primary_endpoint_defined": true,
+    "analysis_plan_prespecified": true,
+    "safety_reviewed": true,
+    "labeling_rationale": "anchors the efficacy and safety claims on the label",
+    "data_sources": ["phase 3 trial database", "central safety review"],
+    "monitor_signals": [
+      "grade 3+ adverse events",
+      "treatment-related serious adverse events"
+    ],
+    "high_risk_population": false
+  },
+  "provenance": {
+    "source_tool": "trial_design_engine",
+    "run_id": "trial-2026-0003",
+    "version": "3.2.0",
+    "timestamp": "2026-03-05T11:15:00+00:00",
+    "confidence_level": 0.9
+  }
+}

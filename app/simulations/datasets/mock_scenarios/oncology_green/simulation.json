@@ -1,0 +1,30 @@
+{
+  "block_id": "onc-sim-2026-057",
+  "tier": "in_silico_synthetic",
+  "endpoint": "overall_survival",
+  "claim": "Digital-twin simulation projects a 4.2-month median OS improvement at 24-month horizon (exposure-matched).",
+  "effect_direction": "positive",
+  "dose_range": [200.0, 400.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to death from any cause",
+    "qualified": true,
+    "midd_qualified": true,
+    "model_informed": true,
+    "labeling_rationale": "supports survival narrative in clinical studies subsection",
+    "data_sources": [
+      "digital twin NSCLC cohort v3.2",
+      "exposure-response simulator v2.1",
+      "PD-L1 responder archetype library"
+    ],
+    "bootstrap_iterations": 2000,
+    "uncertainty_interval_95": [2.8, 5.9]
+  },
+  "provenance": {
+    "source_tool": "simulation_orchestrator",
+    "run_id": "sim-onc-2026-0057",
+    "version": "2.1.0",
+    "timestamp": "2026-02-20T10:30:00+00:00",
+    "confidence_level": 0.84
+  }
+}

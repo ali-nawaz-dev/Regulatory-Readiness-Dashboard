@@ -1,0 +1,41 @@
+{
+  "block_id": "onc-trial-KN-901",
+  "tier": "observed_human",
+  "endpoint": "overall_survival",
+  "claim": "Phase 3 KEYNOTE-901 randomized double-blind trial meets pre-specified OS primary endpoint (HR 0.71, p<0.001).",
+  "effect_direction": "positive",
+  "dose_range": [200.0, 400.0],
+  "safety_signal": true,
+  "payload": {
+    "endpoint_definition": "time from randomization to death from any cause",
+    "protocol_registered": true,
+    "protocol_registry_id": "NCT04912345",
+    "primary_endpoint_defined": true,
+    "analysis_plan_prespecified": true,
+    "sap_finalized_before_unblinding": true,
+    "safety_reviewed": true,
+    "dsmb_reviews_completed": 4,
+    "labeling_rationale": "anchors efficacy and safety claims across Sections 6 and 14",
+    "data_sources": [
+      "phase 3 trial EDC",
+      "central imaging review",
+      "independent adjudication committee"
+    ],
+    "randomization_ratio": "1:1",
+    "enrollment": 1208,
+    "monitor_signals": [
+      "grade 3+ adverse events",
+      "treatment-related serious adverse events",
+      "immune-mediated adverse events"
+    ],
+    "high_risk_population": false,
+    "multiplicity_control": "Hochberg procedure, alpha=0.025 two-sided"
+  },
+  "provenance": {
+    "source_tool": "trial_design_engine",
+    "run_id": "trial-KN-901-final",
+    "version": "3.4.1",
+    "timestamp": "2026-03-14T16:20:00+00:00",
+    "confidence_level": 0.92
+  }
+}

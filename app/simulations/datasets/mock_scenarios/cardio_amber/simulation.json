@@ -1,0 +1,28 @@
+{
+  "block_id": "cv-sim-2026-019",
+  "tier": "in_silico_synthetic",
+  "endpoint": "major_adverse_cardiac_events",
+  "claim": "Higher-exposure simulation projects MACE reduction at doses above the currently proposed clinical range.",
+  "effect_direction": "positive",
+  "dose_range": [25.0, 50.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "composite of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke",
+    "qualified": false,
+    "qualified_reason": "exposure-response model not yet qualified for MACE endpoint under MIDD framework",
+    "midd_qualified": false,
+    "model_informed": true,
+    "labeling_rationale": "supports future dose-finding discussion with agency",
+    "data_sources": [
+      "digital twin cardiovascular cohort v1.2",
+      "exposure-response simulator v2.1"
+    ]
+  },
+  "provenance": {
+    "source_tool": "simulation_orchestrator",
+    "run_id": "sim-cv-2026-0019",
+    "version": "2.1.0",
+    "timestamp": "2026-02-28T08:55:00+00:00",
+    "confidence_level": 0.58
+  }
+}

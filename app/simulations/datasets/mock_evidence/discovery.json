@@ -1,0 +1,24 @@
+{
+  "block_id": "discovery-001",
+  "tier": "in_silico_synthetic",
+  "endpoint": "progression_free_survival",
+  "claim": "Target engagement at proposed dose yields >60% pathway inhibition.",
+  "effect_direction": "positive",
+  "dose_range": [10.0, 50.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to disease progression or death",
+    "qualified": true,
+    "midd_qualified": true,
+    "model_informed": true,
+    "labeling_rationale": "supports dose selection rationale in label",
+    "data_sources": ["QSP model v2.1", "PK/PD simulation suite"]
+  },
+  "provenance": {
+    "source_tool": "discovery_pipeline",
+    "run_id": "disc-2026-0001",
+    "version": "1.4.2",
+    "timestamp": "2026-01-10T12:00:00+00:00",
+    "confidence_level": 0.78
+  }
+}

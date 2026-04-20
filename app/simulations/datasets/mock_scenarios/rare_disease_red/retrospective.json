@@ -1,0 +1,28 @@
+{
+  "block_id": "rare-retro-2026-001",
+  "tier": "retrospective_observational",
+  "endpoint": "annualized_hypoglycemic_episodes",
+  "claim": "Natural-history registry of GSD-Ib patients establishes baseline annualized rate of severe hypoglycemic episodes (median 6.2/year).",
+  "effect_direction": "unknown",
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "number of severe hypoglycemic episodes per patient-year, as recorded in registry diaries",
+    "bias_diagnostics_run": false,
+    "bias_diagnostics_gap": "no comparator arm in natural-history data; only descriptive statistics available",
+    "labeling_rationale": "establishes external control baseline for future single-arm trial",
+    "data_sources": [
+      "GSD International Patient Registry",
+      "EURO-NMD rare disease network"
+    ],
+    "cohort_size": 87,
+    "followup_months_median": 36,
+    "pediatric_fraction": 0.71
+  },
+  "provenance": {
+    "source_tool": "retrospective_engine",
+    "run_id": "retro-rare-2026-0001",
+    "version": "0.9.3",
+    "timestamp": "2026-02-02T15:20:00+00:00",
+    "confidence_level": 0.48
+  }
+}

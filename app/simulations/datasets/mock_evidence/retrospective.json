@@ -1,0 +1,23 @@
+{
+  "block_id": "retro-001",
+  "tier": "retrospective_observational",
+  "endpoint": "progression_free_survival",
+  "claim": "Real-world PFS advantage consistent with trial estimate.",
+  "effect_direction": "positive",
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to disease progression or death",
+    "bias_diagnostics_run": true,
+    "labeling_rationale": "supports external validity statement in label",
+    "data_sources": ["electronic health records", "claims database"],
+    "cohort_size": 4820,
+    "followup_months_median": 18
+  },
+  "provenance": {
+    "source_tool": "retrospective_engine",
+    "run_id": "retro-2026-0007",
+    "version": "0.9.3",
+    "timestamp": "2026-02-01T09:30:00+00:00",
+    "confidence_level": 0.72
+  }
+}

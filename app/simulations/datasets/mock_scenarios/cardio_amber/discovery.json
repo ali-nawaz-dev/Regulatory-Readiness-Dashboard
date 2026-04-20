@@ -1,0 +1,29 @@
+{
+  "block_id": "cv-disc-2026-008",
+  "tier": "in_silico_synthetic",
+  "endpoint": "major_adverse_cardiac_events",
+  "claim": "Factor Xa inhibitor antixora reduces simulated 3-component MACE events by approximately 18% in high-risk post-ACS population.",
+  "effect_direction": "positive",
+  "dose_range": [5.0, 15.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "composite of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke",
+    "qualified": true,
+    "midd_qualified": true,
+    "model_informed": true,
+    "labeling_rationale": "supports dose rationale in Section 12.3 if confirmed",
+    "data_sources": [
+      "cardiovascular QSP model v1.8",
+      "coagulation cascade simulator v0.9"
+    ],
+    "indication": "post-acute coronary syndrome secondary prevention",
+    "simulated_trials": 2500
+  },
+  "provenance": {
+    "source_tool": "discovery_pipeline",
+    "run_id": "disc-cv-2026-0008",
+    "version": "1.5.0",
+    "timestamp": "2026-01-22T11:45:00+00:00",
+    "confidence_level": 0.71
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "block_id": "rare-disc-2026-002",
+  "tier": "in_silico_synthetic",
+  "endpoint": "glycogen_clearance_rate",
+  "claim": "Enzyme replacement candidate trixemasib restores glycogen clearance to ~70% of healthy-reference in in-silico hepatocyte model.",
+  "effect_direction": "positive",
+  "dose_range": [0.5, 3.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "mean glycogen reduction in simulated hepatocytes at 24 weeks, normalized to healthy reference",
+    "qualified": false,
+    "qualified_reason": "no regulatory precedent qualifying this QSP framework for GSD-Ib",
+    "midd_qualified": false,
+    "model_informed": true,
+    "labeling_rationale": "",
+    "data_sources": [
+      "hepatocyte QSP model v0.4 (internal, unpublished)",
+      "literature-derived enzyme kinetics"
+    ],
+    "indication": "Glycogen Storage Disease Type Ib (pediatric, ultra-rare)",
+    "species_translation_caveat": "no validated mouse-to-human translation factor for this target"
+  },
+  "provenance": {
+    "source_tool": "discovery_pipeline",
+    "run_id": "disc-rare-2026-0002",
+    "version": "1.4.2",
+    "timestamp": "2026-01-05T10:00:00+00:00",
+    "confidence_level": 0.42
+  }
+}

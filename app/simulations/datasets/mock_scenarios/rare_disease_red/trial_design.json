@@ -1,0 +1,35 @@
+{
+  "block_id": "rare-design-2026-001",
+  "tier": "retrospective_observational",
+  "endpoint": "annualized_hypoglycemic_episodes",
+  "claim": "Proposed single-arm first-in-human study using natural-history registry as external control; protocol in draft, not yet registered.",
+  "effect_direction": "unknown",
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "number of severe hypoglycemic episodes per patient-year, as recorded in registry diaries",
+    "protocol_registered": false,
+    "primary_endpoint_defined": true,
+    "analysis_plan_prespecified": false,
+    "safety_reviewed": false,
+    "document_status": "internal draft v0.3",
+    "labeling_rationale": "",
+    "data_sources": [
+      "sponsor protocol drafting committee"
+    ],
+    "planned_enrollment": 12,
+    "open_items": [
+      "IRB submissions pending across 4 pediatric centers",
+      "no DSMB charter yet",
+      "pediatric safety monitoring plan not finalized",
+      "no agency pre-IND meeting scheduled"
+    ],
+    "high_risk_population": true
+  },
+  "provenance": {
+    "source_tool": "trial_design_engine",
+    "run_id": "design-rare-2026-0001-draft",
+    "version": "3.2.0",
+    "timestamp": "2026-03-02T17:30:00+00:00",
+    "confidence_level": 0.35
+  }
+}

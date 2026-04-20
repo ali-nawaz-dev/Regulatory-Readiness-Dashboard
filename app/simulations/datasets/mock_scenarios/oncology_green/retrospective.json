@@ -1,0 +1,40 @@
+{
+  "block_id": "onc-retro-2026-031",
+  "tier": "retrospective_observational",
+  "endpoint": "progression_free_survival",
+  "claim": "Real-world PFS in comparable PD-L1-high NSCLC cohort is consistent with trial point estimate (hazard ratio 0.61 vs 0.58).",
+  "effect_direction": "positive",
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to disease progression or death",
+    "bias_diagnostics_run": true,
+    "bias_diagnostics_methods": [
+      "propensity score matching",
+      "negative-control outcome",
+      "E-value sensitivity analysis"
+    ],
+    "labeling_rationale": "supports external validity statement in clinical studies subsection",
+    "data_sources": [
+      "Flatiron Health EHR",
+      "IQVIA oncology claims",
+      "SEER-Medicare linked cohort"
+    ],
+    "cohort_size": 6312,
+    "followup_months_median": 22,
+    "confounders_adjusted": [
+      "age",
+      "sex",
+      "ECOG performance status",
+      "stage",
+      "smoking history",
+      "PD-L1 expression"
+    ]
+  },
+  "provenance": {
+    "source_tool": "retrospective_engine",
+    "run_id": "retro-onc-2026-0031",
+    "version": "1.0.1",
+    "timestamp": "2026-02-08T14:05:00+00:00",
+    "confidence_level": 0.78
+  }
+}

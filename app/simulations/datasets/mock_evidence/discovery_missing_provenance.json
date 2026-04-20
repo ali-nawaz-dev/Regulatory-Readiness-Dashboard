@@ -1,0 +1,17 @@
+{
+  "block_id": "discovery-missing-001",
+  "tier": "in_silico_synthetic",
+  "endpoint": "progression_free_survival",
+  "claim": "Pathway inhibition claim with incomplete provenance.",
+  "effect_direction": "positive",
+  "payload": {
+    "endpoint_definition": "time from randomization to disease progression or death",
+    "qualified": false
+  },
+  "provenance": {
+    "source_tool": "discovery_pipeline",
+    "run_id": "",
+    "version": "1.4.2",
+    "confidence_level": 0.55
+  }
+}

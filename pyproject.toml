@@ -1,0 +1,34 @@
+[project]
+name = "cureforge"
+version = "0.1.0"
+description = "Regulatory Evidence Packager and Readiness Auditor"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.14",
+    "langgraph>=1.1.6",
+    "langgraph-checkpoint-sqlite>=3.0.3",
+    "python-dotenv>=1.2.2",
+    "pydantic>=2.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+exclude = ["runs*", "tests*", "app.tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["app/tests"]
+pythonpath = [".."]

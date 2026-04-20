@@ -1,0 +1,39 @@
+{
+  "block_id": "cv-trial-ANTIXORA-2",
+  "tier": "observed_human",
+  "endpoint": "major_adverse_cardiac_events",
+  "claim": "Phase 2b ANTIXORA-2 dose-ranging trial shows nominal MACE reduction at the 10 mg dose, but trial was not powered for the composite.",
+  "effect_direction": "positive",
+  "dose_range": [5.0, 15.0],
+  "safety_signal": true,
+  "payload": {
+    "endpoint_definition": "composite of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke",
+    "protocol_registered": true,
+    "protocol_registry_id": "NCT05112233",
+    "primary_endpoint_defined": true,
+    "analysis_plan_prespecified": false,
+    "sap_finalized_before_unblinding": false,
+    "sap_gap": "statistical analysis plan for MACE subcomponent analysis finalized after interim data review",
+    "safety_reviewed": true,
+    "dsmb_reviews_completed": 2,
+    "labeling_rationale": "informs Phase 3 design; not sufficient for label claims yet",
+    "data_sources": [
+      "phase 2b trial EDC",
+      "sponsor safety review committee"
+    ],
+    "enrollment": 412,
+    "monitor_signals": [
+      "major bleeding events",
+      "clinically relevant non-major bleeding",
+      "grade 3+ adverse events"
+    ],
+    "high_risk_population": true
+  },
+  "provenance": {
+    "source_tool": "trial_design_engine",
+    "run_id": "trial-ANTIXORA-2-interim",
+    "version": "3.1.0",
+    "timestamp": "2026-03-22T09:00:00+00:00",
+    "confidence_level": 0.63
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "block_id": "rare-sim-2026-003",
+  "tier": "in_silico_synthetic",
+  "endpoint": "annualized_hypoglycemic_episodes",
+  "claim": "PBPK/PD simulation of trixemasib projects ~40% reduction in severe hypoglycemic episodes, but prediction interval spans no effect.",
+  "effect_direction": "positive",
+  "dose_range": [0.5, 3.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "number of severe hypoglycemic episodes per patient-year, as recorded in registry diaries",
+    "qualified": false,
+    "qualified_reason": "PBPK model not yet externally qualified against any observed pediatric GSD-Ib PK data",
+    "midd_qualified": false,
+    "model_informed": true,
+    "labeling_rationale": "",
+    "data_sources": [
+      "adult PBPK template (extrapolated)",
+      "hepatocyte QSP model v0.4 (internal, unpublished)"
+    ],
+    "uncertainty_interval_95": [-0.15, 0.58],
+    "pediatric_extrapolation_warning": "no observed pediatric PK; allometric scaling only"
+  },
+  "provenance": {
+    "source_tool": "simulation_orchestrator",
+    "run_id": "sim-rare-2026-0003",
+    "version": "2.0.1",
+    "timestamp": "2026-02-18T09:40:00+00:00",
+    "confidence_level": 0.39
+  }
+}

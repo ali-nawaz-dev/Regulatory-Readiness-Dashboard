@@ -1,0 +1,23 @@
+{
+  "policy_version": "1.0.0",
+  "weights": {
+    "preclinical_rationale": 0.15,
+    "trial_methods": 0.20,
+    "statistical_analysis": 0.15,
+    "safety_update": 0.20,
+    "labeling_logic": 0.10,
+    "rwe_support": 0.10,
+    "midd_support": 0.10
+  },
+  "hard_gates": {
+    "require_observed_human_evidence": true,
+    "require_safety_update": true,
+    "max_unresolved_high_severity_contradictions": 0
+  },
+  "thresholds": {
+    "overall_readiness": {
+      "pass": 0.8,
+      "borderline": 0.5
+    }
+  }
+}

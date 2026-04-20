@@ -1,0 +1,31 @@
+{
+  "block_id": "onc-disc-2026-014",
+  "tier": "in_silico_synthetic",
+  "endpoint": "progression_free_survival",
+  "claim": "Pembrolumab-next achieves >65% PD-L1 pathway inhibition at clinically relevant exposures in NSCLC QSP model.",
+  "effect_direction": "positive",
+  "dose_range": [100.0, 400.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to disease progression or death",
+    "qualified": true,
+    "midd_qualified": true,
+    "model_informed": true,
+    "labeling_rationale": "supports exposure-response rationale in Section 12.2",
+    "data_sources": [
+      "QSP oncology model v4.1",
+      "PK/PD simulation suite v2.3",
+      "target-engagement biomarker library"
+    ],
+    "indication": "non-small cell lung cancer (1L, PD-L1 >=50%)",
+    "simulated_trials": 5000,
+    "convergence_diagnostics": "R-hat < 1.01 on all reported parameters"
+  },
+  "provenance": {
+    "source_tool": "discovery_pipeline",
+    "run_id": "disc-onc-2026-0014",
+    "version": "1.5.0",
+    "timestamp": "2026-01-18T09:15:00+00:00",
+    "confidence_level": 0.82
+  }
+}

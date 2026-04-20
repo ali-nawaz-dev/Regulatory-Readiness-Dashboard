@@ -1,0 +1,37 @@
+{
+  "block_id": "cv-retro-2026-012",
+  "tier": "retrospective_observational",
+  "endpoint": "major_adverse_cardiac_events",
+  "claim": "Observational analysis of factor Xa inhibitor class in post-ACS registry suggests a modest MACE reduction, but cohort imbalance limits inference.",
+  "effect_direction": "positive",
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "composite of cardiovascular death, myocardial infarction, stroke, or hospitalization for heart failure",
+    "bias_diagnostics_run": false,
+    "bias_diagnostics_gap": "negative-control outcomes not yet implemented for this cohort",
+    "labeling_rationale": "",
+    "data_sources": [
+      "NCDR CathPCI registry (partial extract)",
+      "commercial claims dataset"
+    ],
+    "cohort_size": 2140,
+    "followup_months_median": 11,
+    "confounders_adjusted": [
+      "age",
+      "sex",
+      "diabetes"
+    ],
+    "confounders_not_adjusted": [
+      "renal function",
+      "prior bleeding history",
+      "concomitant antiplatelet regimen"
+    ]
+  },
+  "provenance": {
+    "source_tool": "retrospective_engine",
+    "run_id": "retro-cv-2026-0012",
+    "version": "0.9.3",
+    "timestamp": "2026-02-14T13:10:00+00:00",
+    "confidence_level": 0.54
+  }
+}

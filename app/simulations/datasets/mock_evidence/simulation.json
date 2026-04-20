@@ -1,0 +1,24 @@
+{
+  "block_id": "sim-001",
+  "tier": "in_silico_synthetic",
+  "endpoint": "overall_survival",
+  "claim": "Digital-twin simulation projects overall survival benefit at 24 months.",
+  "effect_direction": "positive",
+  "dose_range": [20.0, 40.0],
+  "safety_signal": false,
+  "payload": {
+    "endpoint_definition": "time from randomization to death from any cause",
+    "qualified": true,
+    "midd_qualified": true,
+    "model_informed": true,
+    "labeling_rationale": "supports survival narrative in clinical section",
+    "data_sources": ["digital twin cohort v3", "exposure-response simulator"]
+  },
+  "provenance": {
+    "source_tool": "simulation_orchestrator",
+    "run_id": "sim-2026-0042",
+    "version": "2.0.1",
+    "timestamp": "2026-02-12T15:45:00+00:00",
+    "confidence_level": 0.81
+  }
+}

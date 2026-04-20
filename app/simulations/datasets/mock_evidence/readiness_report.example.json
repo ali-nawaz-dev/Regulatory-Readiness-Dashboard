@@ -1,0 +1,167 @@
+{
+  "blocking_issues": [],
+  "contradictions": [],
+  "evidence_bundle": {
+    "in_silico_synthetic": [
+      {
+        "block_id": "discovery-001",
+        "claim": "Target engagement at proposed dose yields >60% pathway inhibition.",
+        "dose_range": [
+          10.0,
+          50.0
+        ],
+        "effect_direction": "positive",
+        "endpoint": "progression_free_survival",
+        "payload": {
+          "data_sources": [
+            "QSP model v2.1",
+            "PK/PD simulation suite"
+          ],
+          "endpoint_definition": "time from randomization to disease progression or death",
+          "labeling_rationale": "supports dose selection rationale in label",
+          "midd_qualified": true,
+          "model_informed": true,
+          "qualified": true
+        },
+        "provenance": {
+          "confidence_level": 0.78,
+          "run_id": "disc-2026-0001",
+          "source_tool": "discovery_pipeline",
+          "timestamp": "2026-01-10T12:00:00Z",
+          "version": "1.4.2"
+        },
+        "safety_signal": false,
+        "tier": "in_silico_synthetic"
+      },
+      {
+        "block_id": "sim-001",
+        "claim": "Digital-twin simulation projects overall survival benefit at 24 months.",
+        "dose_range": [
+          20.0,
+          40.0
+        ],
+        "effect_direction": "positive",
+        "endpoint": "overall_survival",
+        "payload": {
+          "data_sources": [
+            "digital twin cohort v3",
+            "exposure-response simulator"
+          ],
+          "endpoint_definition": "time from randomization to death from any cause",
+          "labeling_rationale": "supports survival narrative in clinical section",
+          "midd_qualified": true,
+          "model_informed": true,
+          "qualified": true
+        },
+        "provenance": {
+          "confidence_level": 0.81,
+          "run_id": "sim-2026-0042",
+          "source_tool": "simulation_orchestrator",
+          "timestamp": "2026-02-12T15:45:00Z",
+          "version": "2.0.1"
+        },
+        "safety_signal": false,
+        "tier": "in_silico_synthetic"
+      }
+    ],
+    "observed_human": [
+      {
+        "block_id": "trial-001",
+        "claim": "Phase 3 randomized controlled trial meets pre-specified OS endpoint.",
+        "dose_range": [
+          20.0,
+          40.0
+        ],
+        "effect_direction": "positive",
+        "endpoint": "overall_survival",
+        "payload": {
+          "analysis_plan_prespecified": true,
+          "data_sources": [
+            "phase 3 trial database",
+            "central safety review"
+          ],
+          "endpoint_definition": "time from randomization to death from any cause",
+          "high_risk_population": false,
+          "labeling_rationale": "anchors the efficacy and safety claims on the label",
+          "monitor_signals": [
+            "grade 3+ adverse events",
+            "treatment-related serious adverse events"
+          ],
+          "primary_endpoint_defined": true,
+          "protocol_registered": true,
+          "safety_reviewed": true
+        },
+        "provenance": {
+          "confidence_level": 0.9,
+          "run_id": "trial-2026-0003",
+          "source_tool": "trial_design_engine",
+          "timestamp": "2026-03-05T11:15:00Z",
+          "version": "3.2.0"
+        },
+        "safety_signal": true,
+        "tier": "observed_human"
+      }
+    ],
+    "retrospective_observational": [
+      {
+        "block_id": "retro-001",
+        "claim": "Real-world PFS advantage consistent with trial estimate.",
+        "dose_range": null,
+        "effect_direction": "positive",
+        "endpoint": "progression_free_survival",
+        "payload": {
+          "bias_diagnostics_run": true,
+          "cohort_size": 4820,
+          "data_sources": [
+            "electronic health records",
+            "claims database"
+          ],
+          "endpoint_definition": "time from randomization to disease progression or death",
+          "followup_months_median": 18,
+          "labeling_rationale": "supports external validity statement in label"
+        },
+        "provenance": {
+          "confidence_level": 0.72,
+          "run_id": "retro-2026-0007",
+          "source_tool": "retrospective_engine",
+          "timestamp": "2026-02-01T09:30:00Z",
+          "version": "0.9.3"
+        },
+        "safety_signal": false,
+        "tier": "retrospective_observational"
+      }
+    ]
+  },
+  "major_risks": [],
+  "overall_readiness_score": 0.92,
+  "postmarket_plan": {
+    "cadence": "semi-annually with annual aggregate safety reports",
+    "data_sources": [
+      "PK/PD simulation suite",
+      "QSP model v2.1",
+      "central safety review",
+      "claims database",
+      "digital twin cohort v3",
+      "electronic health records",
+      "exposure-response simulator",
+      "phase 3 trial database",
+      "post-market registry",
+      "spontaneous adverse event reports"
+    ],
+    "escalation_thresholds": {
+      "mortality_escalation_threshold": "any treatment-related death",
+      "review_board_convention": "convene safety review board if any escalation threshold is met for two consecutive reporting periods",
+      "serious_ae_rate_per_patient_year": 0.01,
+      "signal_confirmation_threshold_events": 5
+    },
+    "signals_to_monitor": [
+      "grade 3+ adverse events",
+      "overall_survival: investigator-flagged safety signal",
+      "treatment-related serious adverse events"
+    ]
+  },
+  "recommended_next_experiments": [],
+  "regulatory_engagement_questions": [
+    "Confirm that the current evidence package meets the agency's expectations for submission readiness."
+  ]
+}

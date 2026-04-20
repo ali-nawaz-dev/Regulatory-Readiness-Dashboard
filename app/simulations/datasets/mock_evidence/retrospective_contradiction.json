@@ -1,0 +1,22 @@
+{
+  "block_id": "retro-contradiction-001",
+  "tier": "retrospective_observational",
+  "endpoint": "overall_survival",
+  "claim": "Real-world OS analysis suggests negative effect on survival at 24 months.",
+  "effect_direction": "negative",
+  "safety_signal": true,
+  "payload": {
+    "endpoint_definition": "time from index date to death from any cause",
+    "bias_diagnostics_run": true,
+    "data_sources": ["electronic health records", "claims database"],
+    "cohort_size": 3100,
+    "followup_months_median": 24
+  },
+  "provenance": {
+    "source_tool": "retrospective_engine",
+    "run_id": "retro-2026-0099",
+    "version": "0.9.3",
+    "timestamp": "2026-02-18T10:00:00+00:00",
+    "confidence_level": 0.68
+  }
+}
