@@ -5,8 +5,6 @@ trial-design outputs into a structured evidence package with a readiness
 score, explicit deficiencies, next-step recommendations, and a signed,
 immutable run snapshot.
 
-Built for [TASK5](../TASK5.md).
-
 ---
 
 ## What it does
